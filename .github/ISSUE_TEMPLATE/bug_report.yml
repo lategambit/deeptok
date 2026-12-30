@@ -1,0 +1,25 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      description: The command, the message and, if possible, the scene from script.json. Remove any keys.
+      placeholder: "python -m deeptok make examples/paper-folding ... Error: ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system, Python, Node.js and FFmpeg version, voice provider
+      placeholder: Windows 11, Python 3.12, Node.js 24, FFmpeg 8, piper
+    validations:
+      required: true

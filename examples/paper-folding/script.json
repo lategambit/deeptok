@@ -1,0 +1,74 @@
+{
+  "title": "Fold a sheet of paper 42 times",
+  "language": "en",
+  "badge": "MATH IN A MINUTE",
+  "voice": { "provider": "piper" },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "title",
+      "kicker": "One sheet of paper",
+      "headline": "Fold it 42 times",
+      "stamp": "42 folds",
+      "sentences": [
+        "Take one sheet of paper.",
+        "It is a tenth of a millimeter thick.",
+        "Now fold it in half, 42|forty-two times."
+      ]
+    },
+    {
+      "id": "guess",
+      "type": "question",
+      "hint": "Guess first. Then go on.",
+      "options": ["As a book", "As a tower", "It reaches the Moon"],
+      "sentences": ["How thick does it get?"]
+    },
+    {
+      "id": "steps",
+      "type": "compare",
+      "top": "Every fold doubles it",
+      "left": { "title": "After 10 folds", "big": "10 cm", "note": "a thick book" },
+      "right": { "title": "After 20 folds", "big": "105 m", "note": "a tall tower" },
+      "sentences": [
+        "After ten folds it is 10|ten centimeters thick.",
+        "After twenty folds it is 105|one_hundred_and_five meters."
+      ]
+    },
+    {
+      "id": "moon",
+      "type": "number",
+      "kicker": "After 42 folds",
+      "value": 439804,
+      "suffix": " km",
+      "label": "The Moon: about 384,400 km",
+      "sentences": [
+        "After forty-two folds it is almost 440,000|four_hundred_and_forty_thousand kilometers.",
+        "That is farther than the Moon."
+      ]
+    },
+    {
+      "id": "term",
+      "type": "term",
+      "kicker": "This is called",
+      "term": "Exponential growth",
+      "sentences": [
+        "This is called exponential growth.",
+        "Every step multiplies what is already there."
+      ]
+    },
+    {
+      "id": "myth",
+      "type": "myth",
+      "kicker": "Many people think:",
+      "stamp": "WRONG",
+      "sentences": ["Small steps stay small.", "Not if every step doubles."]
+    },
+    {
+      "id": "quote",
+      "type": "quote",
+      "label": "REMEMBER",
+      "footer": "0.1 mm × 2^42 = 439,804 km",
+      "sentences": ["Growth that doubles looks harmless, until it suddenly does not."]
+    }
+  ]
+}

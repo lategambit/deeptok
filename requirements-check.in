@@ -1,0 +1,3 @@
+# Only for `python -m deeptok check` (listening check)
+faster-whisper==1.2.1
+numpy>=2.0
